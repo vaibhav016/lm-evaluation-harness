@@ -1,5 +1,8 @@
+# dataset_path repointed from the original script-based `social_i_qa` (unsupported by
+# datasets>=3, "Dataset scripts are no longer supported") to the script-free parquet mirror
+# `lighteval/siqa`, which has the identical schema (context/question/answerA-C/label).
 task: social_iqa
-dataset_path: social_i_qa
+dataset_path: lighteval/siqa
 dataset_name: null
 output_type: multiple_choice
 training_split: train
